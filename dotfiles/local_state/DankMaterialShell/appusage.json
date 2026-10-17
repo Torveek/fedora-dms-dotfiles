@@ -69,8 +69,8 @@
       "exec": "/usr/share/codium/codium %F",
       "icon": "vscodium",
       "comment": "Code Editing. Redefined.",
-      "usageCount": 25,
-      "lastUsed": 1791141451732
+      "usageCount": 28,
+      "lastUsed": 1792180353539
     },
     "libreoffice-writer": {
       "name": "LibreOffice Writer",
@@ -125,8 +125,8 @@
       "exec": "mpv --player-operation-mode=pseudo-gui -- %U",
       "icon": "mpv",
       "comment": "Play movies and songs",
-      "usageCount": 1,
-      "lastUsed": 1783711694020
+      "usageCount": 2,
+      "lastUsed": 1792268281041
     },
     "net.thunderbird.Thunderbird": {
       "name": "Thunderbird",
@@ -181,24 +181,24 @@
       "exec": "helium %U",
       "icon": "helium",
       "comment": "Access the Internet",
-      "usageCount": 13,
-      "lastUsed": 1791054126868
+      "usageCount": 15,
+      "lastUsed": 1792093945534
     },
     "Throne": {
       "name": "Throne",
       "exec": "/opt/Throne/Throne -appdata",
       "icon": "/opt/Throne/Throne.png",
       "comment": "Qt based cross-platform GUI proxy configuration manager (backend: sing-box)",
-      "usageCount": 53,
-      "lastUsed": 1791267807941
+      "usageCount": 65,
+      "lastUsed": 1792262600283
     },
     "md.obsidian.Obsidian": {
       "name": "Obsidian",
       "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=obsidian.sh --file-forwarding md.obsidian.Obsidian @@u %U @@",
       "icon": "md.obsidian.Obsidian",
       "comment": "Obsidian",
-      "usageCount": 15,
-      "lastUsed": 1790102327825
+      "usageCount": 17,
+      "lastUsed": 1792153469749
     },
     "virt-manager": {
       "name": "Virtual Machine Manager",

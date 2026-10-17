@@ -12,34 +12,35 @@
     "thunar"
   ],
   "showThirdPartyPlugins": true,
-  "lastPlayerIdentity": "Helium",
+  "lastPlayerIdentity": "Mozilla org.mozilla.firefox",
   "timeLocale": "ru",
   "niriOutputSettings": {
     "eDP-1": {}
   },
   "lastAppliedIconTheme": "Adwaita",
   "launcherLastMode": "apps",
-  "launcherLastQuery": "vir",
+  "launcherLastQuery": "m",
   "launcherQueryHistory": [
+    "m",
+    "vs",
+    "ob",
+    "thr",
+    "he",
+    "hel",
+    "th",
+    "obs",
     "vir",
     "clas",
     "virt",
     "dou",
     "gith",
-    "vs",
     "tit",
     "h",
     "t",
     "heli",
-    "thr",
-    "th",
     "ass",
     "b",
-    "hel",
-    "he",
     "tra",
-    "ob",
-    "obs",
     "doub",
     "v",
     "thro",
@@ -69,10 +70,9 @@
     "as",
     "cl",
     "double",
-    "ou",
-    "cava"
+    "ou"
   ],
   "settingsSidebarExpandedIds": ",displays,network,applications,power_security,dankbar,system,",
   "settingsSidebarCollapsedIds": ",dock_launcher,",
-  "configVersion": 4
+  "configVersion": 5
 }

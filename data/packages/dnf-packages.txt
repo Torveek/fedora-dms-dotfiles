@@ -79,6 +79,7 @@ gum
 helium-bin
 hostname
 hunspell
+iperf3
 iproute
 iptables-nft
 iptstate
@@ -200,6 +201,7 @@ vim-minimal
 virt-install
 virt-manager
 virt-viewer
+vlc
 wget2-wget
 which
 whois
