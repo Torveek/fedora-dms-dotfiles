@@ -16,5 +16,6 @@ x-scheme-handler/clash=clash-verge.desktop;
 x-scheme-handler/clash-verge=clash-verge.desktop;
 x-scheme-handler/mailto=net.thunderbird.Thunderbird.desktop;
 application/json=codium.desktop;
+text/markdown=md.obsidian.Obsidian.desktop;
 
 [Removed Associations]

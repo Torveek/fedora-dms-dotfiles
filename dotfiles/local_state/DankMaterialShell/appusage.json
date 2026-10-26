@@ -13,16 +13,16 @@
       "exec": "firefox %u",
       "icon": "firefox",
       "comment": "Browse the Web",
-      "usageCount": 37,
-      "lastUsed": 1791207462759
+      "usageCount": 42,
+      "lastUsed": 1793000462620
     },
     "btrfs-assistant": {
       "name": "Btrfs Assistant",
       "exec": "btrfs-assistant-launcher",
       "icon": "btrfs-assistant",
       "comment": "Change system settings",
-      "usageCount": 13,
-      "lastUsed": 1790627330118
+      "usageCount": 14,
+      "lastUsed": 1792781783337
     },
     "kvantummanager": {
       "name": "Kvantum Manager",
@@ -149,8 +149,8 @@
       "exec": "doublecmd-qt",
       "icon": "doublecmd",
       "comment": "Double Commander QT5 is a cross platform open source file manager with two panels side by side.",
-      "usageCount": 11,
-      "lastUsed": 1791212531979
+      "usageCount": 12,
+      "lastUsed": 1792699078759
     },
     "net.epson.epsonscan2": {
       "name": "Epson Scan 2",
@@ -181,24 +181,24 @@
       "exec": "helium %U",
       "icon": "helium",
       "comment": "Access the Internet",
-      "usageCount": 15,
-      "lastUsed": 1792093945534
+      "usageCount": 17,
+      "lastUsed": 1792745089462
     },
     "Throne": {
       "name": "Throne",
       "exec": "/opt/Throne/Throne -appdata",
       "icon": "/opt/Throne/Throne.png",
       "comment": "Qt based cross-platform GUI proxy configuration manager (backend: sing-box)",
-      "usageCount": 65,
-      "lastUsed": 1792262600283
+      "usageCount": 74,
+      "lastUsed": 1792952887189
     },
     "md.obsidian.Obsidian": {
       "name": "Obsidian",
       "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=obsidian.sh --file-forwarding md.obsidian.Obsidian @@u %U @@",
       "icon": "md.obsidian.Obsidian",
       "comment": "Obsidian",
-      "usageCount": 17,
-      "lastUsed": 1792153469749
+      "usageCount": 24,
+      "lastUsed": 1793000577059
     },
     "virt-manager": {
       "name": "Virtual Machine Manager",
@@ -207,6 +207,30 @@
       "comment": "Manage virtual machines",
       "usageCount": 7,
       "lastUsed": 1791273670751
+    },
+    "ranger": {
+      "name": "ranger",
+      "exec": "ranger",
+      "icon": "utilities-terminal",
+      "comment": "Launches the ranger file manager",
+      "usageCount": 1,
+      "lastUsed": 1792690928454
+    },
+    "com.visualstudio.CodeOSS": {
+      "name": "VSCodium",
+      "exec": "/usr/share/codium/codium %F",
+      "icon": "vscodium",
+      "comment": "Code Editing. Redefined.",
+      "usageCount": 1,
+      "lastUsed": 1792695483686
+    },
+    "filezilla": {
+      "name": "FileZilla",
+      "exec": "filezilla",
+      "icon": "filezilla",
+      "comment": "Download and upload files via FTP, FTPS and SFTP",
+      "usageCount": 2,
+      "lastUsed": 1792956189229
     }
   }
 }

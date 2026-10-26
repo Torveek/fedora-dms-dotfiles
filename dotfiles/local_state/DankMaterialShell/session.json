@@ -1,34 +1,47 @@
 {
   "wallpaperPath": "/home/torvik/Documents/wallpapers/Purple-Twisted-Cool-Galaxy.jpg",
+  "weatherLocation": "",
+  "weatherCoordinates": "56.3264816,44.0051395",
   "wallpaperPathLight": "/home/torvik/Documents/wallpapers/Night monochrome.jpg",
   "wallpaperPathDark": "/home/torvik/Documents/wallpapers/Night monochrome.jpg",
   "wallpaperTransition": "pixelate",
-  "weatherLocation": "",
-  "weatherCoordinates": "56.3264816,44.0051395",
-  "pinnedApps": [
-    "Throne",
-    "Alacritty",
-    "org.mozilla.firefox",
-    "thunar"
-  ],
+  "dockPins": {
+    "dock": [
+      "Throne",
+      "Alacritty",
+      "org.mozilla.firefox",
+      "thunar"
+    ]
+  },
   "showThirdPartyPlugins": true,
   "lastPlayerIdentity": "Mozilla org.mozilla.firefox",
   "timeLocale": "ru",
   "niriOutputSettings": {
     "eDP-1": {}
   },
+  "islandFreePositions": {
+    "[\"eDP-1\",\"dot1792699934320\"]": {
+      "x": 0.5002484695923824,
+      "y": 0.5162890424973577
+    }
+  },
   "lastAppliedIconTheme": "Adwaita",
   "launcherLastMode": "apps",
-  "launcherLastQuery": "m",
+  "launcherLastQuery": "ob",
   "launcherQueryHistory": [
-    "m",
-    "vs",
     "ob",
-    "thr",
-    "he",
-    "hel",
-    "th",
+    "file",
     "obs",
+    "bt",
+    "th",
+    "heliu",
+    "doub",
+    "vs",
+    "o",
+    "he",
+    "m",
+    "thr",
+    "hel",
     "vir",
     "clas",
     "virt",
@@ -41,11 +54,9 @@
     "ass",
     "b",
     "tra",
-    "doub",
     "v",
     "thro",
     "scre",
-    "bt",
     "tr",
     "throe",
     "throne",
@@ -67,12 +78,7 @@
     "am",
     "happ",
     "v2ra",
-    "as",
-    "cl",
-    "double",
-    "ou"
+    "as"
   ],
-  "settingsSidebarExpandedIds": ",displays,network,applications,power_security,dankbar,system,",
-  "settingsSidebarCollapsedIds": ",dock_launcher,",
-  "configVersion": 5
+  "configVersion": 7
 }

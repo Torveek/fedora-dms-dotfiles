@@ -1,5 +1,5 @@
 [org/gnome/desktop/interface]
-accent-color='slate'
+accent-color='blue'
 color-scheme='prefer-dark'
 cursor-size=24
 document-font-name='MesloLGS Nerd Font 11'
@@ -14,7 +14,7 @@ titlebar-font='MesloLGS Nerd Font Bold 11'
 [org/gtk/settings/file-chooser]
 date-format='regular'
 location-mode='path-bar'
-show-hidden=true
+show-hidden=false
 show-size-column=true
 show-type-column=true
 sidebar-width=189
@@ -23,7 +23,7 @@ sort-directories-first=false
 sort-order='ascending'
 type-format='category'
 window-position=(20, 20)
-window-size=(762, 765)
+window-size=(762, 769)
 
 [org/virt-manager/virt-manager]
 manager-window-height=1028
