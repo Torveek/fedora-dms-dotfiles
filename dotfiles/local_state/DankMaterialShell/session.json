@@ -2,6 +2,19 @@
   "wallpaperPath": "/home/torvik/Documents/wallpapers/Purple-Twisted-Cool-Galaxy.jpg",
   "weatherLocation": "",
   "weatherCoordinates": "56.3264816,44.0051395",
+  "lockScreenAutoPositions": {
+    "eDP-1": {
+      "width": 1536,
+      "height": 864,
+      "positions": {
+        "lock_clock": {
+          "x": 48,
+          "y": 606
+        }
+      }
+    }
+  },
+  "repoMoveNoticeVersion": "v2.1.1",
   "wallpaperPathLight": "/home/torvik/Documents/wallpapers/Night monochrome.jpg",
   "wallpaperPathDark": "/home/torvik/Documents/wallpapers/Night monochrome.jpg",
   "wallpaperTransition": "pixelate",
@@ -14,7 +27,7 @@
     ]
   },
   "showThirdPartyPlugins": true,
-  "lastPlayerIdentity": "Mozilla org.mozilla.firefox",
+  "lastPlayerIdentity": "VLC media player",
   "timeLocale": "ru",
   "niriOutputSettings": {
     "eDP-1": {}
@@ -27,18 +40,26 @@
   },
   "lastAppliedIconTheme": "Adwaita",
   "launcherLastMode": "apps",
-  "launcherLastQuery": "ob",
+  "launcherLastQuery": "vl",
   "launcherQueryHistory": [
+    "vl",
+    "vkc",
     "ob",
-    "file",
+    "vlc",
+    "flo",
+    "fl",
+    "librewo",
+    "heli",
+    "he",
+    "vls",
     "obs",
+    "file",
     "bt",
     "th",
     "heliu",
     "doub",
     "vs",
     "o",
-    "he",
     "m",
     "thr",
     "hel",
@@ -50,7 +71,6 @@
     "tit",
     "h",
     "t",
-    "heli",
     "ass",
     "b",
     "tra",
@@ -71,14 +91,7 @@
     "do",
     "thun",
     "lou",
-    "ep",
-    "ar",
-    "z",
-    "7",
-    "am",
-    "happ",
-    "v2ra",
-    "as"
+    "ep"
   ],
   "configVersion": 7
 }

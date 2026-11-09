@@ -1,2 +1,3 @@
 md.obsidian.Obsidian
 net.epson.epsonscan2
+one.ablaze.floorp

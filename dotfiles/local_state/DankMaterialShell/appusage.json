@@ -13,8 +13,8 @@
       "exec": "firefox %u",
       "icon": "firefox",
       "comment": "Browse the Web",
-      "usageCount": 42,
-      "lastUsed": 1793000462620
+      "usageCount": 49,
+      "lastUsed": 1793905386067
     },
     "btrfs-assistant": {
       "name": "Btrfs Assistant",
@@ -181,24 +181,24 @@
       "exec": "helium %U",
       "icon": "helium",
       "comment": "Access the Internet",
-      "usageCount": 17,
-      "lastUsed": 1792745089462
+      "usageCount": 21,
+      "lastUsed": 1793821960440
     },
     "Throne": {
       "name": "Throne",
       "exec": "/opt/Throne/Throne -appdata",
       "icon": "/opt/Throne/Throne.png",
       "comment": "Qt based cross-platform GUI proxy configuration manager (backend: sing-box)",
-      "usageCount": 74,
-      "lastUsed": 1792952887189
+      "usageCount": 90,
+      "lastUsed": 1794165380941
     },
     "md.obsidian.Obsidian": {
       "name": "Obsidian",
       "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=obsidian.sh --file-forwarding md.obsidian.Obsidian @@u %U @@",
       "icon": "md.obsidian.Obsidian",
       "comment": "Obsidian",
-      "usageCount": 24,
-      "lastUsed": 1793000577059
+      "usageCount": 33,
+      "lastUsed": 1794165538276
     },
     "virt-manager": {
       "name": "Virtual Machine Manager",
@@ -229,8 +229,24 @@
       "exec": "filezilla",
       "icon": "filezilla",
       "comment": "Download and upload files via FTP, FTPS and SFTP",
+      "usageCount": 3,
+      "lastUsed": 1793043832327
+    },
+    "vlc": {
+      "name": "VLC media player",
+      "exec": "/usr/bin/vlc --started-from-file %U",
+      "icon": "vlc",
+      "comment": "Read, capture, broadcast your multimedia streams",
+      "usageCount": 22,
+      "lastUsed": 1794168736703
+    },
+    "one.ablaze.floorp": {
+      "name": "Floorp",
+      "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=floorp --file-forwarding one.ablaze.floorp @@u %u @@",
+      "icon": "one.ablaze.floorp",
+      "comment": "Browse the Web",
       "usageCount": 2,
-      "lastUsed": 1792956189229
+      "lastUsed": 1793910988812
     }
   }
 }
