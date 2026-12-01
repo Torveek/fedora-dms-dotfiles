@@ -190,6 +190,7 @@ tcpdump
 terminus-fonts-console
 Thunar
 thunderbird
+tigervnc
 time
 traceroute
 transmission

@@ -1,16 +1,22 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/torvik/.config/DankMaterialShell/themes/catppuccin/theme.json",
+  "customThemeFile": "/home/torvik/.config/dms/themes/catppuccin/theme.json",
   "registryThemeVariants": {
     "catppuccin": {
       "dark": {
-        "flavor": "macchiato",
+        "flavor": "frappe",
         "accent": "lavender"
       }
     },
     "gnomeAdwaita": "slate",
-    "everforest": "soft"
+    "everforest": "soft",
+    "detroit67": {
+      "dark": {
+        "flavor": "67-dark",
+        "accent": "flashlight-toned"
+      }
+    }
   },
   "matugenScheme": "scheme-smart",
   "matugenSourceMode": "lightness",
@@ -24,7 +30,7 @@
   "blurEnabled": true,
   "foregroundLayerTransparency": 0.3,
   "blurWallpaperOnOverview": true,
-  "wallpaperBackgroundColorMode": "primary",
+  "wallpaperBackgroundColorMode": "black",
   "clockDateFormat": "dd-MMM",
   "greeterAutoLogin": true,
   "spotlightSectionViewModes": {
@@ -95,7 +101,7 @@
       "spacing": 4,
       "innerPadding": 4,
       "bottomGap": 0,
-      "transparency": 1,
+      "transparency": 0.12,
       "widgetTransparency": 1,
       "squareCorners": false,
       "noBackground": true,
@@ -121,7 +127,8 @@
       "batteryColorMode": "theme",
       "widgetOutlineEnabled": false,
       "followInterfaceStyle": true,
-      "widgetFollowInterfaceStyle": false
+      "widgetFollowInterfaceStyle": false,
+      "surfaceColor": "default"
     },
     {
       "id": "dot1792699934320",
@@ -216,6 +223,7 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -281,5 +289,6 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "floatingWindowTitleBars": true
+  "floatingWindowTitleBars": true,
+  "greeterPamExternallyManaged": false
 }

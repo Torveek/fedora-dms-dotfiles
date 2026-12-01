@@ -1,3 +1,7 @@
+com.termius.Termius
+com.valvesoftware.Steam
 md.obsidian.Obsidian
 net.epson.epsonscan2
+net.waterfox.waterfox
 one.ablaze.floorp
+org.flycast.Flycast

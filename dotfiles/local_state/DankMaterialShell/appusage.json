@@ -13,8 +13,8 @@
       "exec": "firefox %u",
       "icon": "firefox",
       "comment": "Browse the Web",
-      "usageCount": 49,
-      "lastUsed": 1793905386067
+      "usageCount": 55,
+      "lastUsed": 1795892894680
     },
     "btrfs-assistant": {
       "name": "Btrfs Assistant",
@@ -61,8 +61,8 @@
       "exec": "AmneziaVPN",
       "icon": "/usr/share/pixmaps/AmneziaVPN.png",
       "comment": "Client of your self-hosted VPN",
-      "usageCount": 7,
-      "lastUsed": 1786132836658
+      "usageCount": 8,
+      "lastUsed": 1795293366737
     },
     "codium": {
       "name": "VSCodium",
@@ -149,8 +149,8 @@
       "exec": "doublecmd-qt",
       "icon": "doublecmd",
       "comment": "Double Commander QT5 is a cross platform open source file manager with two panels side by side.",
-      "usageCount": 12,
-      "lastUsed": 1792699078759
+      "usageCount": 15,
+      "lastUsed": 1795293173518
     },
     "net.epson.epsonscan2": {
       "name": "Epson Scan 2",
@@ -189,16 +189,16 @@
       "exec": "/opt/Throne/Throne -appdata",
       "icon": "/opt/Throne/Throne.png",
       "comment": "Qt based cross-platform GUI proxy configuration manager (backend: sing-box)",
-      "usageCount": 90,
-      "lastUsed": 1794165380941
+      "usageCount": 107,
+      "lastUsed": 1796151337599
     },
     "md.obsidian.Obsidian": {
       "name": "Obsidian",
       "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=obsidian.sh --file-forwarding md.obsidian.Obsidian @@u %U @@",
       "icon": "md.obsidian.Obsidian",
       "comment": "Obsidian",
-      "usageCount": 33,
-      "lastUsed": 1794165538276
+      "usageCount": 35,
+      "lastUsed": 1795253681927
     },
     "virt-manager": {
       "name": "Virtual Machine Manager",
@@ -221,8 +221,8 @@
       "exec": "/usr/share/codium/codium %F",
       "icon": "vscodium",
       "comment": "Code Editing. Redefined.",
-      "usageCount": 1,
-      "lastUsed": 1792695483686
+      "usageCount": 3,
+      "lastUsed": 1795206631229
     },
     "filezilla": {
       "name": "FileZilla",
@@ -237,8 +237,8 @@
       "exec": "/usr/bin/vlc --started-from-file %U",
       "icon": "vlc",
       "comment": "Read, capture, broadcast your multimedia streams",
-      "usageCount": 22,
-      "lastUsed": 1794168736703
+      "usageCount": 28,
+      "lastUsed": 1794512333041
     },
     "one.ablaze.floorp": {
       "name": "Floorp",
@@ -247,6 +247,70 @@
       "comment": "Browse the Web",
       "usageCount": 2,
       "lastUsed": 1793910988812
+    },
+    "net.waterfox.waterfox": {
+      "name": "Waterfox",
+      "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=waterfox --file-forwarding net.waterfox.waterfox @@u %u @@",
+      "icon": "net.waterfox.waterfox",
+      "comment": "A lightweight, free and open source web browser built for the modern web",
+      "usageCount": 3,
+      "lastUsed": 1794257833527
+    },
+    "gigaide": {
+      "name": "GIGA IDE",
+      "exec": "/opt/GigaIDE/current/bin/idea.sh %f",
+      "icon": "/opt/GigaIDE/current/bin/idea.svg",
+      "comment": "GIGA IDE - Integrated Development Environment",
+      "usageCount": 7,
+      "lastUsed": 1795293126533
+    },
+    "org.flycast.Flycast": {
+      "name": "Flycast",
+      "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=flycast --file-forwarding org.flycast.Flycast @@ %f @@",
+      "icon": "org.flycast.Flycast",
+      "comment": "Play your favourite Dreamcast games on your PC",
+      "usageCount": 1,
+      "lastUsed": 1795204264798
+    },
+    "com.retrodev.blastem": {
+      "name": "BlastEm",
+      "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=blastem --file-forwarding com.retrodev.blastem @@ %f @@",
+      "icon": "com.retrodev.blastem",
+      "comment": "Mega Drive/Genesis Emulator",
+      "usageCount": 4,
+      "lastUsed": 1795206010505
+    },
+    "gigaide-ce": {
+      "name": "GigaIDE Community Edition",
+      "exec": "/home/torvik/.local/opt/gigaide-ce/bin/idea.sh %f",
+      "icon": "/home/torvik/.local/opt/gigaide-ce/bin/idea.svg",
+      "comment": "GigaIDE CE with GigaCode AI Assistant (IntelliJ Platform)",
+      "usageCount": 3,
+      "lastUsed": 1795378045570
+    },
+    "com.valvesoftware.Steam": {
+      "name": "Steam",
+      "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=/app/bin/steam --file-forwarding com.valvesoftware.Steam @@u %U @@",
+      "icon": "com.valvesoftware.Steam",
+      "comment": "Application for managing and playing games on Steam",
+      "usageCount": 4,
+      "lastUsed": 1795894624931
+    },
+    "dev.zed.Zed": {
+      "name": "Zed",
+      "exec": "/home/torvik/.local/zed.app/bin/zed %U",
+      "icon": "/home/torvik/.local/zed.app/share/icons/hicolor/512x512/apps/zed.png",
+      "comment": "A high-performance, multiplayer code editor.",
+      "usageCount": 2,
+      "lastUsed": 1795895088457
+    },
+    "vncviewer": {
+      "name": "TigerVNC",
+      "exec": "/usr/bin/vncviewer",
+      "icon": "tigervnc",
+      "comment": "Connect to VNC server and display remote desktop",
+      "usageCount": 1,
+      "lastUsed": 1796066776874
     }
   }
 }

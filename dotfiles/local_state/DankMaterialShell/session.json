@@ -14,10 +14,9 @@
       }
     }
   },
-  "repoMoveNoticeVersion": "v2.1.1",
+  "repoMoveNoticeVersion": "v2.1.2",
   "wallpaperPathLight": "/home/torvik/Documents/wallpapers/Night monochrome.jpg",
   "wallpaperPathDark": "/home/torvik/Documents/wallpapers/Night monochrome.jpg",
-  "wallpaperTransition": "pixelate",
   "dockPins": {
     "dock": [
       "Throne",
@@ -27,7 +26,7 @@
     ]
   },
   "showThirdPartyPlugins": true,
-  "lastPlayerIdentity": "VLC media player",
+  "lastPlayerIdentity": "Mozilla org.mozilla.firefox",
   "timeLocale": "ru",
   "niriOutputSettings": {
     "eDP-1": {}
@@ -38,14 +37,39 @@
       "y": 0.5162890424973577
     }
   },
+  "greeterSyncPending": true,
+  "greeterSyncBaseline": {
+    "greeterPamExternallyManaged": false
+  },
   "lastAppliedIconTheme": "Adwaita",
   "launcherLastMode": "apps",
-  "launcherLastQuery": "vl",
   "launcherQueryHistory": [
-    "vl",
-    "vkc",
+    "vnc",
+    "ze",
+    "zed",
+    "ste",
+    "gig",
+    "am",
+    "giga",
+    "do",
+    "gi",
     "ob",
+    "agy",
+    "vs",
+    "bla",
+    "blas",
+    "bl",
+    "p7",
+    "dou",
+    "fly",
+    "gia",
+    "doub",
     "vlc",
+    "vl",
+    "w",
+    "wa",
+    "water",
+    "vkc",
     "flo",
     "fl",
     "librewo",
@@ -57,8 +81,6 @@
     "bt",
     "th",
     "heliu",
-    "doub",
-    "vs",
     "o",
     "m",
     "thr",
@@ -66,32 +88,12 @@
     "vir",
     "clas",
     "virt",
-    "dou",
     "gith",
     "tit",
     "h",
     "t",
     "ass",
-    "b",
-    "tra",
-    "v",
-    "thro",
-    "scre",
-    "tr",
-    "throe",
-    "throne",
-    "eliu",
-    "ter",
-    "app",
-    "v2",
-    "hap",
-    "ha",
-    "term",
-    "2",
-    "do",
-    "thun",
-    "lou",
-    "ep"
+    "b"
   ],
   "configVersion": 7
 }
